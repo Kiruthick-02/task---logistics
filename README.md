@@ -148,7 +148,7 @@ output.csv
 
 ---
 
-## 📈 Key Features
+##  Key Features
 
 * Priority-based delivery handling
 * Balanced agent workload
@@ -157,7 +157,7 @@ output.csv
 
 ---
 
-## ⚖️ Advantages
+##  Advantages
 
 * Reduces delivery time for high-priority tasks
 * Prevents agent overload
@@ -165,7 +165,7 @@ output.csv
 
 ---
 
-## 🚧 Limitations
+##  Limitations
 
 * Does not consider real-world constraints like:
 
@@ -175,7 +175,7 @@ output.csv
 
 ---
 
-## 📁 Project Files
+##  Project Files
 
 * `delivery.py` → Main program
 * `input.csv` → Input dataset
